@@ -519,7 +519,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"PizzaTower_GM2",
   "resources":[
@@ -528,7 +528,6 @@
     {"id":{"name":"Steamworks","path":"extensions/Steamworks/Steamworks.yy",},},
     {"id":{"name":"fnt_caption","path":"fonts/fnt_caption/fnt_caption.yy",},},
     {"id":{"name":"font1","path":"fonts/font1/font1.yy",},},
-    {"id":{"name":"NoteFromMe","path":"notes/NoteFromMe/NoteFromMe.yy",},},
     {"id":{"name":"obj_achievement_custom","path":"objects/obj_achievement_custom/obj_achievement_custom.yy",},},
     {"id":{"name":"obj_achievement_enemiesdead","path":"objects/obj_achievement_enemiesdead/obj_achievement_enemiesdead.yy",},},
     {"id":{"name":"obj_achievement_pause","path":"objects/obj_achievement_pause/obj_achievement_pause.yy",},},
