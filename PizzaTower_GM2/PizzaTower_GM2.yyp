@@ -116,6 +116,7 @@
     {"$GMFolder":"","%Name":"States","folderPath":"folders/Scripts/Player/States.yy","name":"States","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Ratblock","folderPath":"folders/Scripts/Ratblock.yy","name":"Ratblock","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Save System","folderPath":"folders/Scripts/Save System.yy","name":"Save System","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Steamworks","folderPath":"folders/Scripts/Steamworks.yy","name":"Steamworks","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"TDP Text","folderPath":"folders/Scripts/TDP Text.yy","name":"TDP Text","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Toppin Monsters","folderPath":"folders/Scripts/Toppin Monsters.yy","name":"Toppin Monsters","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Unused","folderPath":"folders/Scripts/Unused.yy","name":"Unused","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -519,7 +520,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"PizzaTower_GM2",
   "resources":[
@@ -1741,6 +1742,7 @@
     {"id":{"name":"cutscene_end_action","path":"scripts/cutscene_end_action/cutscene_end_action.yy",},},
     {"id":{"name":"cutscene_superpinball","path":"scripts/cutscene_superpinball/cutscene_superpinball.yy",},},
     {"id":{"name":"enemy_states","path":"scripts/enemy_states/enemy_states.yy",},},
+    {"id":{"name":"ExtensionCore_api","path":"scripts/ExtensionCore_api/ExtensionCore_api.yy",},},
     {"id":{"name":"gameframe_macros","path":"scripts/gameframe_macros/gameframe_macros.yy",},},
     {"id":{"name":"gameframe","path":"scripts/gameframe/gameframe.yy",},},
     {"id":{"name":"GamepadSetVibration","path":"scripts/GamepadSetVibration/GamepadSetVibration.yy",},},
@@ -1979,6 +1981,7 @@
     {"id":{"name":"scr_ventilator_add_leaf","path":"scripts/scr_ventilator_add_leaf/scr_ventilator_add_leaf.yy",},},
     {"id":{"name":"scr_vigilante","path":"scripts/scr_vigilante/scr_vigilante.yy",},},
     {"id":{"name":"scr_warbg","path":"scripts/scr_warbg/scr_warbg.yy",},},
+    {"id":{"name":"Steamworks_API","path":"scripts/Steamworks_API/Steamworks_API.yy",},},
     {"id":{"name":"swap_mode","path":"scripts/swap_mode/swap_mode.yy",},},
     {"id":{"name":"tdp_input_classes","path":"scripts/tdp_input_classes/tdp_input_classes.yy",},},
     {"id":{"name":"tdp_input","path":"scripts/tdp_input/tdp_input.yy",},},
