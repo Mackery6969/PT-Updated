@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ExtensionCore_api",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ExtensionCore_api",
+  "parent":{
+    "name":"Steamworks",
+    "path":"folders/Scripts/Steamworks.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

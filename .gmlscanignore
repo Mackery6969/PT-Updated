@@ -1,2 +1,6 @@
 # Haxe-generated third-party code (GameFrame)
 PizzaTower_GM2/scripts/gameframe/
+
+# YoYo Games Steamworks extension GML (generated, vendored with the extension)
+PizzaTower_GM2/scripts/Steamworks_API/
+PizzaTower_GM2/scripts/ExtensionCore_api/

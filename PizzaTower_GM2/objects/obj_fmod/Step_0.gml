@@ -1,9 +1,9 @@
-steam_update();
+steam_api_run_callbacks();
 if (!global.steam_api)
 {
-	if (steam_initialised())
+	if (steam_api_is_initialized())
 	{
-		if (steam_stats_ready())
+		if (global.steam_stats_received)
 		{
 			global.steam_api = true;
 		}
@@ -11,13 +11,14 @@ if (!global.steam_api)
 }
 else if (room != Loadiingroom)
 {
-	if (steam_is_screenshot_requested())
+	if (global.steam_screenshot_requested)
 	{
+		global.steam_screenshot_requested = false;
 		var date = date_current_datetime();
 		var name = string_concat("PizzaTower_", global.screenshotcount++, date_get_second(date), date_get_minute(date), date_get_month(date), date_get_year(date), ".png");
 		name = string_concat("screenshots/", name);
 		trace("Screenshot saved ", name);
 		screen_save(name);
-		steam_send_screenshot(name, window_get_width(), window_get_height());
+		steam_screenshots_add_screenshot_to_library(name, "", window_get_width(), window_get_height());
 	}
 }
