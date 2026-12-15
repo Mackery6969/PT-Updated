@@ -1,6 +1,10 @@
 # Haxe-generated third-party code (GameFrame)
 PizzaTower_GM2/scripts/gameframe/
 
+# YoYo Games FMOD extension wrapper scripts (GMEXT-FMOD)
+PizzaTower_GM2/scripts/ExtBufferIO/
+PizzaTower_GM2/scripts/Fmod_Definitions/
+PizzaTower_GM2/scripts/Fmod_Functions/
 # YoYo Games Steamworks extension GML (generated, vendored with the extension)
 PizzaTower_GM2/scripts/Steamworks_API/
 PizzaTower_GM2/scripts/ExtensionCore_api/

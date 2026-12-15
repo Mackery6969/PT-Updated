@@ -18,6 +18,7 @@ HAVE FUN NOW MOVING ON EXTRACTED DESCRIPTION
 - [GameMaker LTS IDE Version 2022.0.1.31](https://gms.yoyogames.com/GameMaker-Installer-2022.0.1.31.exe)
 - [GameMaker Runtime Version 2022.0.1.30](https://drive.google.com/file/d/1NGlNwAVUgff5biokP7SW8mbp4lYafb6e/view?usp=sharing)
 - [Steamworks SDK 1.65](https://partner.steamgames.com/?goto=%2Fdownloads%2Fsteamworks_sdk_165.zip) (needed by the Steamworks extension 3.1.0)
+- [FMOD Engine 2.03 for Windows](https://www.fmod.com/download#fmodengine) (needs a free fmod.com account), used by YoYo Games' [FMOD extension](https://github.com/YoYoGames/GMEXT-FMOD)
 # How To Install
 
 <details>
@@ -27,6 +28,7 @@ HAVE FUN NOW MOVING ON EXTRACTED DESCRIPTION
   2. Attempt to install LTS runtime 2022.1.30.
   3. Download the [Steamworks SDK](https://partner.steamgames.com/?goto=%2Fdownloads%2Fsteamworks_sdk_165.zip)
   4. extract the SDK to a new directory: `C:\steamworksSdk` (the extracted location must match this file path: `C:\steamworksSdk\Readme.txt`)
+  5. Install the [FMOD Engine 2.03 for Windows](https://www.fmod.com/download#fmodengine) to its default location (`C:\Program Files (x86)\FMOD SoundSystem\FMOD Studio API Windows`). If you install it somewhere else, open the `FMOD` extension in the IDE and set **Windows SDK** to the folder that contains the `api` subfolder.
      
   <details>
     <summary><h2>If the runtime failed to install</h2></summary>
