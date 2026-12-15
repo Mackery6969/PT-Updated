@@ -33,7 +33,7 @@ function scr_player_hurt()
 		movespeed = 0;
 		state = states.normal;
 	}
-	if (scr_solid(x + hsp, y))
+	if (hsp != 0 && scr_solid(x + sign(hsp), y) && !place_meeting(x + sign(hsp), y, obj_slope))
 	{
 		movespeed = 0;
 	}
