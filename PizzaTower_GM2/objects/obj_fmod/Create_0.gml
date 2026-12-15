@@ -24,6 +24,7 @@ for (var i = 0; i < array_length(banks); i++)
 global.sound_map = ds_map_create();
 global.steam_api = false;
 global.steam_stats_received = false;
+global.steam_init_error_logged = false;
 global.steam_screenshot_requested = false;
 global.screenshotcount = 0;
 // Steamworks 3.x reports stats and screenshot requests through callbacks,
