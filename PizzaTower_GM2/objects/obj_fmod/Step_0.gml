@@ -3,10 +3,19 @@ if (!global.steam_api)
 {
 	if (steam_api_is_initialized())
 	{
-		if (global.steam_stats_received)
+		// Steam loads the local user's stats at startup. The callback may not
+		// reach the game, so also count them as ready once a known
+		// achievement can be read (it returns undefined until then).
+		if (global.steam_stats_received || !is_undefined(steam_userstats_get_achievement("ACH_ENTRANCE_1")))
 		{
 			global.steam_api = true;
+			trace("Steam API ready");
 		}
+	}
+	else if (!global.steam_init_error_logged)
+	{
+		global.steam_init_error_logged = true;
+		trace("Steam init failed: ", steam_api_last_error());
 	}
 }
 else if (room != Loadiingroom)
