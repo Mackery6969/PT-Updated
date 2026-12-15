@@ -33,7 +33,11 @@ function scr_player_hurt()
 		movespeed = 0;
 		state = states.normal;
 	}
-	if (scr_solid(x + hsp, y))
+	// Only cancel the knockback against an actual wall right next to the player.
+	// Checking x + hsp killed it whenever a wall was within 8px, and slopes
+	// (which scr_collide walks up) also counted, so knockback toward an uphill
+	// slope never moved the player horizontally.
+	if (hsp != 0 && scr_solid(x + sign(hsp), y) && !place_meeting(x + sign(hsp), y, obj_slope))
 	{
 		movespeed = 0;
 	}
