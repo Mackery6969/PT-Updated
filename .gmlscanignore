@@ -5,3 +5,6 @@ PizzaTower_GM2/scripts/gameframe/
 PizzaTower_GM2/scripts/ExtBufferIO/
 PizzaTower_GM2/scripts/Fmod_Definitions/
 PizzaTower_GM2/scripts/Fmod_Functions/
+# YoYo Games Steamworks extension GML (generated, vendored with the extension)
+PizzaTower_GM2/scripts/Steamworks_API/
+PizzaTower_GM2/scripts/ExtensionCore_api/

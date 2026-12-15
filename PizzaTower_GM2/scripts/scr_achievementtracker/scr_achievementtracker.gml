@@ -213,9 +213,10 @@ function scr_steam_unlock_achievement(_achievement)
 		if (!is_undefined(steamach))
 		{
 			trace("Steam achievement unlocked! ", steamach);
-			if (!steam_get_achievement(steamach))
+			if (!steam_userstats_get_achievement(steamach))
 			{
-				steam_set_achievement(steamach);
+				steam_userstats_set_achievement(steamach);
+				steam_userstats_store_stats();
 			}
 		}
 		else

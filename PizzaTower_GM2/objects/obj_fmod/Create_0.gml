@@ -23,4 +23,21 @@ for (var i = 0; i < array_length(banks); i++)
 }
 global.sound_map = ds_map_create();
 global.steam_api = false;
+global.steam_stats_received = false;
+global.steam_init_error_logged = false;
+global.steam_screenshot_requested = false;
 global.screenshotcount = 0;
+// Steamworks 3.x reports stats and screenshot requests through callbacks,
+// which fire from steam_api_run_callbacks() in obj_fmod's Step event.
+steam_userstats_set_callback_user_stats_received(function(_result)
+{
+	if (_result.result == SteamApiResult.Ok)
+	{
+		global.steam_stats_received = true;
+	}
+});
+steam_screenshots_set_callback_screenshot_requested(function()
+{
+	global.steam_screenshot_requested = true;
+});
+steam_screenshots_hook_screenshots(true);
