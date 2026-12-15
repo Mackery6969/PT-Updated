@@ -513,12 +513,14 @@
     {"$GMIncludedFile":"","%Name":"Master.strings.bank","CopyToMask":-1,"filePath":"datafiles/sound/Desktop","name":"Master.strings.bank","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"music.bank","CopyToMask":-1,"filePath":"datafiles/sound/Desktop","name":"music.bank","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"sfx.bank","CopyToMask":-1,"filePath":"datafiles/sound/Desktop","name":"sfx.bank","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+    {"$GMIncludedFile":"","%Name":"steam_api64.dll","CopyToMask":-1,"filePath":"datafiles","name":"steam_api64.dll","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"steam_appid.txt","CopyToMask":-1,"filePath":"datafiles","name":"steam_appid.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+    {"$GMIncludedFile":"","%Name":"Steamworks_x64.dll","CopyToMask":-1,"filePath":"datafiles","name":"Steamworks_x64.dll","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
   ],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"PizzaTower_GM2",
   "resources":[
