@@ -415,9 +415,6 @@
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"credits.txt","CopyToMask":-1,"filePath":"datafiles","name":"credits.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
-    {"$GMIncludedFile":"","%Name":"fmod-gamemaker.dll","CopyToMask":-1,"filePath":"datafiles","name":"fmod-gamemaker.dll","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
-    {"$GMIncludedFile":"","%Name":"fmod.dll","CopyToMask":-1,"filePath":"datafiles","name":"fmod.dll","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
-    {"$GMIncludedFile":"","%Name":"fmodstudio.dll","CopyToMask":-1,"filePath":"datafiles","name":"fmodstudio.dll","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"gameframe_x64.dll","CopyToMask":-1,"filePath":"datafiles","name":"gameframe_x64.dll","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"br.def","CopyToMask":-1,"filePath":"datafiles/lang","name":"br.def","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"br.txt","CopyToMask":-1,"filePath":"datafiles/lang","name":"br.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
@@ -523,8 +520,12 @@
   },
   "name":"PizzaTower_GM2",
   "resources":[
-    {"id":{"name":"fmod_gms","path":"extensions/fmod_gms/fmod_gms.yy",},},
+    {"id":{"name":"ExtBufferIO","path":"scripts/ExtBufferIO/ExtBufferIO.yy",},},
+    {"id":{"name":"FMOD","path":"extensions/FMOD/FMOD.yy",},},
+    {"id":{"name":"Fmod_Definitions","path":"scripts/Fmod_Definitions/Fmod_Definitions.yy",},},
+    {"id":{"name":"Fmod_Functions","path":"scripts/Fmod_Functions/Fmod_Functions.yy",},},
     {"id":{"name":"gameframe_native","path":"extensions/gameframe_native/gameframe_native.yy",},},
+    {"id":{"name":"scr_fmod_compat","path":"scripts/scr_fmod_compat/scr_fmod_compat.yy",},},
     {"id":{"name":"Steamworks","path":"extensions/Steamworks/Steamworks.yy",},},
     {"id":{"name":"fnt_caption","path":"fonts/fnt_caption/fnt_caption.yy",},},
     {"id":{"name":"font1","path":"fonts/font1/font1.yy",},},
