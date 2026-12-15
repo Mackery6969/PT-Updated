@@ -1,4 +1,3 @@
-// A thrown baddie (other) flying into this baddie kills it.
 var victim = baddieID;
 var thrower = other.baddieID;
 if (!instance_exists(victim) || !instance_exists(thrower) || victim == thrower)
